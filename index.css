@@ -1,0 +1,11 @@
+:root{--bg:#071229;--panel:#0f1724;--accent:#1E90FF}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,Arial;background:linear-gradient(180deg,#071028,#041023);color:#eaf2ff}
+.app{display:flex;height:100vh}
+.sidebar{width:260px;padding:20px;background:rgba(255,255,255,0.02);border-right:1px solid rgba(255,255,255,0.03)}
+.brand{font-weight:700;color:var(--accent);margin-bottom:12px}
+.glist{display:flex;flex-direction:column;gap:8px}
+.guild{padding:8px;border-radius:8px;cursor:pointer}
+.main-panel{flex:1;padding:20px;overflow:auto}
+.topbar{display:flex;justify-content:flex-end;margin-bottom:12px}
+.panel .card{background:rgba(255,255,255,0.02);padding:16px;border-radius:12px;margin-bottom:12px}
